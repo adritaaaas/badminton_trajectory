@@ -1,0 +1,5 @@
+venv/
+frames/
+videos/
+*.task
+__pycache__/
